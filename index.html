@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bước xác nhận</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(180deg, #f3f9ff 0%, #e1f1ff 100%);
+      color: #163a5c;
+      padding: 20px;
+    }
+
+    .card {
+      text-align: center;
+      width: 100%;
+      max-width: 380px;
+    }
+
+    .icon-box {
+      width: 72px;
+      height: 72px;
+      margin: 0 auto 24px;
+      background: rgba(255, 255, 255, 0.85);
+      border-radius: 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 0 10px 25px rgba(74, 144, 226, 0.12);
+    }
+
+    .subtitle {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      color: #5b82a6;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      font-size: 28px;
+      font-weight: 800;
+      margin-bottom: 8px;
+      color: #113250;
+    }
+
+    .desc {
+      font-size: 15px;
+      color: #5d768d;
+      margin-bottom: 28px;
+    }
+
+    .verify-btn {
+      width: 100%;
+      background: #ffffff;
+      border: none;
+      border-radius: 18px;
+      padding: 18px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      cursor: pointer;
+      box-shadow: 0 12px 30px rgba(74, 144, 226, 0.14);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .verify-btn:active {
+      transform: scale(0.98);
+    }
+
+    .checkbox {
+      width: 32px;
+      height: 32px;
+      border: 2px solid #9cc3e6;
+      border-radius: 8px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #fff;
+      transition: all 0.2s ease;
+    }
+
+    .verify-btn.checked .checkbox {
+      background: #3a86ff;
+      border-color: #3a86ff;
+    }
+
+    .btn-text {
+      font-size: 17px;
+      font-weight: 800;
+      color: #163a5c;
+      letter-spacing: 0.5px;
+    }
+
+    .hint {
+      margin-top: 18px;
+      font-size: 13px;
+      color: #7c93a8;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="icon-box">
+      <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#5b9bd5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+      </svg>
+    </div>
+
+    <div class="subtitle">Bước xác nhận</div>
+    <h1>Xác minh người dùng</h1>
+    <p class="desc">Tích vào ô bên dưới để tiếp tục</p>
+
+    <button class="verify-btn" id="verifyBtn" onclick="goNext()">
+      <span class="checkbox" id="checkIcon"></span>
+      <span class="btn-text">TÔI LÀ NGƯỜI THẬT</span>
+    </button>
+
+    <p class="hint" id="hintText">Chạm vào ô vuông để xác nhận</p>
+  </div>
+
+  <script>
+    function goNext() {
+      const btn = document.getElementById("verifyBtn");
+      const icon = document.getElementById("checkIcon");
+      const hint = document.getElementById("hintText");
+
+      // Hiện dấu tích xanh
+      btn.classList.add("checked");
+      icon.innerHTML = `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>`;
+      hint.textContent = "Đang chuyển hướng...";
+
+      // Tự động qua link khác sau 0.6 giây
+      setTimeout(() => {
+        window.location.href = "https://awdin88.com/?id=317019661";
+      }, 600);
+    }
+  </script>
+</body>
+</html>
